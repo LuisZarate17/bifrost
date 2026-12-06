@@ -19,7 +19,7 @@ unicode-width = "0.2"
 
 # The splash of `hugin-launch` (src/splash.rs): plain Win32 calls, only the features it uses.
 [target.'cfg(windows)'.dependencies.windows-sys]
-version = "0.59"
+version = "0.61"
 features = [
     "Win32_Foundation",
     "Win32_Graphics_Dwm",
