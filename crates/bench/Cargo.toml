@@ -15,4 +15,4 @@ regex = "1"
 # For speedprobe: GlobalMemoryStatusEx, to watch free RAM while a build runs. The version
 # bifrost-core already builds.
 [target."cfg(windows)".dependencies]
-windows = { version = "0.61", features = ["Win32_System_SystemInformation"] }
+windows = { version = "0.62", features = ["Win32_System_SystemInformation"] }

@@ -36,4 +36,4 @@ tauri-plugin-dialog = "2"
 # Deliberately three features, not Vidar’s eight - none of the capture, hook or
 # window machinery belongs in an ordinary window.
 [target."cfg(windows)".dependencies]
-windows = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Console", "Win32_System_Registry"] }
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_System_Console", "Win32_System_Registry"] }
